@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+# runtime state, written next to the installed add-in
+devjobs/
+ClearanceCut.log
+last_settings.json
+
+# local machine configuration
+devbridge.on

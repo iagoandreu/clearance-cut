@@ -1,0 +1,13 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "addin",
+    "id": "deaa5d07-5dcc-4139-badf-1b76d21969fa",
+    "author": "Iago Andreu",
+    "description": {
+        "": "Boolean cut with a clearance parameter, and undercut removal along an insertion direction."
+    },
+    "version": "1.0.0",
+    "runOnStartup": true,
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}
